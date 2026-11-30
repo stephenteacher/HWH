@@ -8,7 +8,7 @@
    version="1.1"
    id="svg48"
    sodipodi:docname="Parallel Axis.svg"
-   inkscape:version="1.4.2 (ebf0e94, 2025-05-08)"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
@@ -32,14 +32,14 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      inkscape:zoom="0.94476022"
-     inkscape:cx="428.15097"
+     inkscape:cx="428.6802"
      inkscape:cy="88.382214"
-     inkscape:window-width="1920"
-     inkscape:window-height="1009"
-     inkscape:window-x="1912"
-     inkscape:window-y="-8"
+     inkscape:window-width="2560"
+     inkscape:window-height="1529"
+     inkscape:window-x="2992"
+     inkscape:window-y="131"
      inkscape:window-maximized="1"
-     inkscape:current-layer="svg48"
+     inkscape:current-layer="g48"
      showguides="true">
     <sodipodi:guide
        position="334.75348,192.1927"
@@ -257,7 +257,15 @@
                x="296"
                y="150"
                style="font-style:normal;font-weight:400;font-size:12px;font-family:Arial, Helvetica, sans-serif;text-decoration:none;text-decoration-line:none;dominant-baseline:text-before-edge;white-space:pre;fill:#000000;fill-opacity:1;stroke:none"
-               id="text24">Centre of Mass</text>
+               id="text24"><tspan
+                 sodipodi:role="line"
+                 id="tspan1"
+                 x="296"
+                 y="150">Centre of Mass</tspan><tspan
+                 sodipodi:role="line"
+                 id="tspan2"
+                 x="296"
+                 y="165">or Centroid</tspan></text>
           </g>
         </g>
       </g>
